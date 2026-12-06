@@ -1,0 +1,5 @@
+Initial 1.0.0 release of BioCodex:
+- Encrypted SQLCipher medical dossier and biomarker tracker
+- Offline PDF lab parsing and encrypted document vault
+- Doctor-visit PDF summaries and multi-profile support
+- Air-gapped build with zero network permissions

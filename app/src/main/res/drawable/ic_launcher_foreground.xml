@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clinical Vault Shield Silhouette with Medical Cross / Biomarker Pulse Cutout -->
+    <path
+        android:fillColor="#F0FBF9"
+        android:pathData="M54,24 L76,32.5 L76,54.5 C76,68.8 66.4,80.2 54,85 C41.6,80.2 32,68.8 32,54.5 L32,32.5 Z" />
+    <!-- Inner Vault Cross / Pulse Emblem -->
+    <path
+        android:fillColor="#0B5F65"
+        android:pathData="M50.5,40 H57.5 V49.5 H67 V56.5 H57.5 V66 H50.5 V56.5 H41 V49.5 H50.5 Z" />
+    <!-- Subtle Biomarker Dot Accent -->
+    <path
+        android:fillColor="#2BD9B8"
+        android:pathData="M54,70.5 A3.5,3.5 0 1,1 54,77.5 A3.5,3.5 0 1,1 54,70.5 Z" />
+</vector>

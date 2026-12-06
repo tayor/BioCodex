@@ -1,0 +1,18 @@
+BioCodex is an air-gapped, offline-first personal medical dossier and lab biomarker vault. It lets you store lab results, track longitudinal biomarker trends, archive clinical documents, and export structured doctor-visit PDF summaries without ever sending health records to a server.
+
+Key features:
+- Encrypted local database (SQLCipher) and encrypted document vault
+- Multi-profile support for personal or family health records
+- Clinical biomarker tracking with reference ranges and trend visualization
+- Offline PDF lab report text parsing powered by FOSS PdfBox-Android
+- Camera document capture for lab sheets and prescriptions
+- Printable doctor-visit summary PDF exports and encrypted local backups
+- Biometric and passphrase vault locking
+
+Privacy and permissions:
+- Strictly air-gapped: INTERNET, ACCESS_NETWORK_STATE, and ACCESS_WIFI_STATE permissions are removed at build time
+- Android cloud backup is disabled (allowBackup=false)
+- Camera permission is used solely for capturing medical documents on-device
+- Zero telemetry, zero cloud sync, and zero proprietary libraries
+
+Licensed under the GNU General Public License v3.0 or later.
